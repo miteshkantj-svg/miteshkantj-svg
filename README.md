@@ -4,7 +4,7 @@
 
 - 📊 Currently working at **upGrad** on assessment content for learning programs
 - 🎓 Completed a Data Science / Analytics program from **upGrad**
-- 🏢 Past roles: Business Analyst (vehicle finance), Executive – Operations (Startek), Customer Support Associate (Technotask, food-delivery process)
+- 🏢 Past roles: Business Analyst (Shreeram Transport), Executive – Operations (Startek), Customer Support Associate (Technotask, food-delivery process)
 - 🔎 Open to **Data Analyst, MIS Executive and Reporting Analyst** roles (Bhopal / Indore / remote / relocation)
 
 ### 🛠️ Skills
